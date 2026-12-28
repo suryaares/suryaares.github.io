@@ -1,554 +1,169 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
-    <title>Suryaprakash-portfolio</title>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <meta content="" name="keywords">
-    <meta content="" name="description">
-
-    <!-- Favicon -->
-    <link href="img/favicon.ico" rel="icon">
-
-    <!-- Google Web Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"> 
-
-    <!-- Icon Font Stylesheet -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
-
-    <!-- Libraries Stylesheet -->
-    <link href="lib/animate/animate.min.css" rel="stylesheet">
-    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
-    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
-
-    <!-- Customized Bootstrap Stylesheet -->
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Template Stylesheet -->
-    <link href="css/style.css" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suryaprakash Samydurai | Data Engineer</title>
+<meta name="description" content="Suryaprakash Samydurai is a data engineer in Chennai with 5+ years of experience building ETL/ELT pipelines, data warehouses and cloud data platforms on Azure and AWS.">
+<meta property="og:title" content="Suryaprakash Samydurai | Data Engineer">
+<meta property="og:description" content="ETL/ELT pipelines, data warehouses and cloud data platforms on Azure and AWS.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1a0f1f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231a0f1f'/%3E%3Cpath d='M16 5l11 5-11 5L5 10z' fill='%23ffc7a3'/%3E%3Cpath d='M5 15l11 5 11-5v3l-11 5-11-5z' fill='%23ff8fa3'/%3E%3Cpath d='M5 21l11 5 11-5v2l-11 5-11-5z' fill='%238f7aa8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
 </head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
 
-<body data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="51">
-    <!-- Spinner Start -->
-    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
-        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
-            <span class="sr-only">Loading...</span>
-        </div>
+<header class="nav">
+  <a class="mark" href="#top">Suryaprakash S</a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a class="pill" href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="name">
+    <div class="intro">
+      <h1 id="name">Suryaprakash Samydurai</h1>
+      <p class="lede">Data engineer in Chennai. I build the pipelines that move, check and store data on Azure and AWS.</p>
+      <p class="actions">
+        <a class="btn solid" href="#work">See my work</a>
+        <a class="btn" href="assets/Suryaprakash_Samydurai_Resume.pdf" download>Download resume</a>
+      </p>
     </div>
-    <!-- Spinner End -->
-
-
-    <!-- Navbar Start -->
-    <nav class="navbar navbar-expand-lg bg-white navbar-light fixed-top shadow py-lg-0 px-4 px-lg-5 wow fadeIn" data-wow-delay="0.1s">
-        <a href="index.html" class="navbar-brand d-block d-lg-none">
-            <h1 class="text-primary fw-bold m-0">Suryaprakash S</h1>
-        </a>
-        <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse justify-content-between py-4 py-lg-0" id="navbarCollapse">
-            <div class="navbar-nav ms-auto py-0">
-                <a href="#home" class="nav-item nav-link active">Home</a>
-                <a href="#about" class="nav-item nav-link">About</a>
-                <a href="#skill" class="nav-item nav-link">Skills</a>
-                <a href="#service" class="nav-item nav-link">Services</a>
-            </div>
-            <div class="navbar-nav me-auto py-0">
-                <a href="#testimonial" class="nav-item nav-link">Testimonial</a>
-                <a href="#contact" class="nav-item nav-link">Contact</a>
-            </div>
-        </div>
-    </nav>
-    <!-- Navbar End -->
-
-
-    <!-- Header Start -->
-    <div class="container-fluid bg-light my-6 mt-0" id="home">
-        <div class="container">
-            <div class="row g-5 align-items-center">
-                <div class="col-lg-6 py-6 pb-0 pt-lg-0">
-                    <h3 class="text-primary mb-3">I'm</h3>
-                    <h1 class="display-3 mb-3">Suryaprakash Samydurai</h1>
-                    <h2 class="typed-text-output d-inline"></h2>
-                    <div class="typed-text d-none">Data Engineer, BigData Analyst, Denodo Certified Architect, IBM certified Data Analyst</div>
-                    <div class="d-flex align-items-center pt-5">
-                        <a href="https://drive.google.com/file/d/1YXLQG6HbkWKwohVIINDv8KtLmkyPCvwx/view?usp=sharing" class="btn btn-primary py-3 px-4 me-5">Download CV</a>
-                        <button type="button" class="btn-play" data-bs-toggle="modal"
-                            data-src="https://www.youtube.com/embed/qWru-b6m030" data-bs-target="#videoModal">
-                            <span></span>
-                        </button>
-                        <h5 class="ms-4 mb-0 d-none d-sm-block">Play Video</h5>
-                    </div>
-                </div>
-                <div class="col-lg-6">
-                    <img class="img-fluid" src="img/pexels-joyce-toh-2912583.jpg" alt="">
-                </div>
-            </div>
-        </div>
+    <div class="scene" id="hero-scene" role="img" aria-label="3D model of a data pipeline: three source databases feed a quality gate, then a three-layer lakehouse, then a dashboard.">
+      <canvas id="hero-canvas"></canvas>
+      <span class="tag" data-tag="sources">Source databases</span>
+      <span class="tag" data-tag="gate">Quality gate</span>
+      <span class="tag" data-tag="lake">Lakehouse</span>
+      <span class="tag" data-tag="dash">Dashboards</span>
     </div>
-    <!-- Header End -->
+  </section>
 
+  <section class="facts" aria-label="At a glance">
+    <div><strong>5+ years</strong><span>building ETL/ELT pipelines, warehouses and cloud data platforms</span></div>
+    <div><strong>100+ a month</strong><span>potential data discrepancies flagged by the monitoring I built for Cigna treasury data</span></div>
+    <div><strong>3 platforms</strong><span>certified on Databricks, Snowflake and Denodo</span></div>
+  </section>
 
-    <!-- Video Modal Start -->
-    <div class="modal modal-video fade" id="videoModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-        <div class="modal-dialog">
-            <div class="modal-content rounded-0">
-                <div class="modal-header">
-                    <h3 class="modal-title" id="exampleModalLabel">Youtube Video</h3>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <!-- 16:9 aspect ratio -->
-                    <div class="ratio ratio-16x9">
-                        <iframe class="embed-responsive-item" src="" id="video" allowfullscreen allowscriptaccess="always"
-                            allow="autoplay"></iframe>
-                    </div>
-                </div>
-            </div>
-        </div>
+  <section class="work" id="work" aria-labelledby="work-h">
+    <h2 id="work-h">Five projects, from legacy servers to live lakehouses</h2>
+    <div class="workgrid">
+      <figure class="stage">
+        <canvas id="work-canvas" aria-hidden="true"></canvas>
+        <figcaption id="work-cap">Old servers feed a lakehouse with three layers of refinement.</figcaption>
+      </figure>
+      <div class="projects">
+        <article data-cap="Old servers feed a lakehouse with three layers of refinement.">
+          <p class="meta">Silicon Labs, IT Applications (EDW). Aug 2024 to Oct 2026</p>
+          <h3>Moving a legacy warehouse to Databricks</h3>
+          <p>I designed and led the end-to-end migration of a legacy data architecture to Databricks, with Spark and Delta Lake pipelines, CI/CD and data governance.</p>
+          <ul>
+            <li>Migrated on-premises data to Azure SQL through Data Factory, with validation and error handling.</li>
+            <li>Wrote a custom Python sync to replace Azure Data Sync, reducing dependency on cloud services.</li>
+            <li>Set up alerting with Azure Monitor and Log Analytics, and provided 24/7 production support.</li>
+          </ul>
+          <p class="stack">Databricks, Apache Spark, Delta Lake, Azure Data Factory, Azure SQL, Python</p>
+        </article>
+        <article data-cap="Every record passes the gate. The suspicious ones drop out.">
+          <p class="meta">Cigna, BICoE Analytics. Jan to Jun 2024</p>
+          <h3>Treasury data that gets checked before anyone uses it</h3>
+          <p>I built the pipeline that moves treasury data from a shared server into Amazon Redshift, and the quality checks around it.</p>
+          <ul>
+            <li>The monitoring framework flagged over 100 potential discrepancies each month and was recognized as a best practice across the analytics team.</li>
+            <li>Orchestrated the workflows with managed Airflow (MWAA) and validated data with Great Expectations.</li>
+            <li>Built Power BI and Tableau dashboards for business users.</li>
+          </ul>
+          <p class="stack">Amazon Redshift, S3, DataSync, Lake Formation, MWAA, Great Expectations, Power BI, Tableau</p>
+        </article>
+        <article data-cap="Data crosses the bridge, and checkpoints confirm it all arrived.">
+          <p class="meta">Innive, Whole Child. Aug to Dec 2023</p>
+          <h3>SQL Server to Snowflake, with nothing lost on the way</h3>
+          <p>I built incremental and batch pipelines to migrate data from Microsoft SQL Server to Snowflake.</p>
+          <ul>
+            <li>Created a Python checkpoint mechanism that verifies complete and accurate transfer between the two systems.</li>
+          </ul>
+          <p class="stack">Snowflake, SQL Server, PySpark, Apache Kafka, Apache Airflow</p>
+        </article>
+        <article data-cap="Each change in the source log lands in its own cell of the cluster.">
+          <p class="meta">Informatica Cloudera CDC. Sep 2022 to Jul 2023</p>
+          <h3>Capturing every change in MySQL</h3>
+          <p>I built a Python change data capture pipeline that reads changes from MySQL and lands them in Cloudera HDFS and Hive.</p>
+          <ul>
+            <li>Integrated Informatica transformations on the Hive data.</li>
+            <li>Automated loading of the transformed results back into HDFS with Python.</li>
+          </ul>
+          <p class="stack">Python, MySQL, Cloudera, HDFS, Hive, Informatica</p>
+        </article>
+        <article data-cap="One virtual layer sits above many sources, so nothing needs copying.">
+          <p class="meta">PySpark framework, Test Data Management. Aug 2021 to Sep 2022</p>
+          <h3>Safe test data from one virtual layer</h3>
+          <p>I designed a test data solution with Denodo as the virtualization layer, giving real-time access to relational databases, files and cloud sources.</p>
+          <ul>
+            <li>Added data masking, profiling and validation so test data stays secure and compliant.</li>
+            <li>Connected it to PySpark and AWS Glue for large-scale ingestion, and to Debezium and Kafka pipelines feeding Snowflake and Cassandra.</li>
+          </ul>
+          <p class="stack">Denodo, PySpark, AWS Glue, Debezium, Kafka, Snowflake, Cassandra</p>
+        </article>
+      </div>
     </div>
-    <!-- Video Modal End -->
+  </section>
 
-
-    <!-- About Start -->
-    <div class="container-xxl py-6" id="about">
-        <div class="container">
-            <div class="row g-5">
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
-                    <div class="d-flex align-items-center mb-5">
-                        <div class="years flex-shrink-0 text-center me-4">
-                            <h1 class="display-1 mb-0">2</h1>
-                            <h5 class="mb-0">Years</h5>
-                        </div>
-                        <h3 class="lh-base mb-0">of working experience as a Data Engineer & Data Analyst</h3>
-                    </div>
-                    <p class="mb-4">
-                        Data analyst with a demonstrated history of working in the information technology and services industry. Skilled in Database, Extract, Transform, Load (ETL), Databases, SQL, and Data Warehousing. Strong information technology professional graduated from loyola institute of technology.
-                        Cloud and data analyst with extensive experience in data analysis, data science, machine learning, stream processing, and cloud architecture. Capable of starting with vague initiatives and formulating precise objectives, strategies, and implementation plans.</p>
-                    <p class="mb-3"><i class="far fa-check-circle text-primary me-3"></i>ETL & Datapipelines</p>
-                    <p class="mb-3"><i class="far fa-check-circle text-primary me-3"></i>Data Analytics</p>
-                    <p class="mb-3"><i class="far fa-check-circle text-primary me-3"></i>Machine learning models</p>
-                    <a class="btn btn-primary py-3 px-5 mt-3" href="">Read More</a>
-                </div>
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
-                    <div class="row g-3 mb-4">
-                        <div class="col-sm-6">
-                            <img class="img-fluid rounded" src="img/about-1.jpg" alt="">
-                        </div>
-                        <div class="col-sm-6">
-                            <img class="img-fluid rounded" src="img/about-2.jpg" alt="">
-                        </div>
-                    </div>
-                    <div class="d-flex align-items-center mb-3">
-                        <h5 class="border-end pe-3 me-3 mb-0">Projects Completed</h5>
-                        <h2 class="text-primary fw-bold mb-0" data-toggle="counter-up">12</h2>
-                    </div>
-                    <p class="mb-0">Self motivated software individual, loves to code, enthusiastic to learn and adapt to new technologies. Interests in Datastructures and Algorithms, System Design and problem solving. Projects completed in Various cloud technologies like Amazon web services, Microsoft Azure and Google Cloud Platform. And also done various data engineering and data analytics project. Tools we are using Informatica, cloudera, Denodo, IBM DB2, Snowflake etc...</p>
-                </div>
-            </div>
-        </div>
+  <section class="exp" id="experience" aria-labelledby="exp-h">
+    <h2 id="exp-h">Experience</h2>
+    <ol>
+      <li><time>Oct 2026 to present</time>
+        <div><h3>Software Engineer, Cognizant</h3><p>Chennai, on the KBC (Belgium) project. I develop and maintain PySpark and Python pipelines on AWS, tune SQL, and keep production data accurate with validation and monitoring.</p></div></li>
+      <li><time>Jul 2021 to Oct 2026</time>
+        <div><h3>Data Engineer, HTC Global Services</h3><p>Chennai. I designed ETL architecture and cloud data warehouses, including a data mesh approach where each domain owns its data, and turned client needs into engineering requirements across the five projects above.</p></div></li>
+      <li><time>Jul 2015 to Apr 2019</time>
+        <div><h3>B.E. Computer Science Engineering</h3><p>Loyola Institute of Technology, Anna University. CGPA 7.0.</p></div></li>
+    </ol>
+    <div class="certs">
+      <h2>Certifications</h2>
+      <ul>
+        <li><strong>SnowPro Associate: Platform</strong><span>Snowflake, Apr 2026</span></li>
+        <li><strong>Data Engineer Associate</strong><span>Databricks, Mar 2026</span></li>
+        <li><strong>Architect Associate 8.0</strong><span>Denodo, Jul 2022</span></li>
+        <li><strong>Data Analyst Specialization</strong><span>IBM on Coursera, 2022</span></li>
+      </ul>
     </div>
-    <!-- About End -->
+  </section>
 
+  <section class="skills" id="skills" aria-labelledby="skills-h">
+    <h2 id="skills-h">What I work with</h2>
+    <dl>
+      <div><dt>Languages</dt><dd class="big">Python, SQL, PySpark</dd></div>
+      <div><dt>Big data</dt><dd>Apache Spark, Azure Databricks, Delta Lake, Apache Kafka, Debezium, Hive, HDFS, Cloudera</dd></div>
+      <div><dt>Azure</dt><dd>Data Factory, Azure SQL, Azure Monitor, Log Analytics, DevOps Boards</dd></div>
+      <div><dt>AWS</dt><dd>Glue, S3, Redshift, Lake Formation, Glue Data Catalog, DataSync, MWAA</dd></div>
+      <div><dt>Databases and warehouses</dt><dd>Snowflake, SQL Server, MySQL, PostgreSQL, Cassandra</dd></div>
+      <div><dt>Orchestration and integration</dt><dd>Apache Airflow, Denodo, Informatica, JAMS</dd></div>
+      <div><dt>Quality, BI and delivery</dt><dd>Great Expectations, Power BI, Tableau, Git, CI/CD, Docker, Jira, Linux</dd></div>
+    </dl>
+    <p class="now">Lately I have been studying agentic workflows and the Model Context Protocol, and sharing notes on <a href="https://www.linkedin.com/in/suryaprakash-s-289988184/">LinkedIn</a>. Earlier code, including my <a href="https://github.com/suryaares/mysql-cloudera.hive-replication">MySQL to Hive replication</a>, is on <a href="https://github.com/suryaares">GitHub</a>.</p>
+  </section>
 
-    <!-- Expertise Start -->
-    <div class="container-xxl py-6 pb-5" id="skill">
-        <div class="container">
-            <div class="row g-5">
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
-                    <h1 class="display-5 mb-5">Skills & Experience</h1>
-                    <p class="mb-4">Stet no et lorem dolor et diam, amet duo ut dolore vero eos. No stet est diam rebum amet diam ipsum clita dolor duo clita sit.</p>
-                    <h3 class="mb-4">My Skills</h3>
-                    <div class="row align-items-center">
-                        <div class="col-md-6">
-                            <div class="skill mb-4">
-                                <div class="d-flex justify-content-between">
-                                    <h6 class="font-weight-bold">Python</h6>
-                                    <h6 class="font-weight-bold">95%</h6>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar bg-primary" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-                            </div>
-                            <div class="skill mb-4">
-                                <div class="d-flex justify-content-between">
-                                    <h6 class="font-weight-bold">SQL</h6>
-                                    <h6 class="font-weight-bold">95%</h6>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar bg-warning" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-                            </div>
-                            <div class="skill mb-4">
-                                <div class="d-flex justify-content-between">
-                                    <h6 class="font-weight-bold">Cloudera</h6>
-                                    <h6 class="font-weight-bold">90%</h6>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar bg-danger" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-md-6">
-                            <div class="skill mb-4">
-                                <div class="d-flex justify-content-between">
-                                    <h6 class="font-weight-bold">ETL & ELT</h6>
-                                    <h6 class="font-weight-bold">90%</h6>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar bg-danger" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-                            </div>
-                            <div class="skill mb-4">
-                                <div class="d-flex justify-content-between">
-                                    <h6 class="font-weight-bold">Data pipelining</h6>
-                                    <h6 class="font-weight-bold">95%</h6>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar bg-dark" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-                            </div>
-                            <div class="skill mb-4">
-                                <div class="d-flex justify-content-between">
-                                    <h6 class="font-weight-bold">AWS,Azure,GCP</h6>
-                                    <h6 class="font-weight-bold">95%</h6>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar bg-info" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
-                    <ul class="nav nav-pills rounded border border-2 border-primary mb-5">
-                        <li class="nav-item w-50">
-                            <button class="nav-link w-100 py-3 fs-5 active" data-bs-toggle="pill" href="#tab-1">Experience</button>
-                        </li>
-                        <li class="nav-item w-50">
-                            <button class="nav-link w-100 py-3 fs-5" data-bs-toggle="pill" href="#tab-2">Education</button>
-                        </li>
-                    </ul>
-                    <div class="tab-content">
-                        <div id="tab-1" class="tab-pane fade show p-0 active">
-                            <div class="row gy-5 gx-4">
-                                <div class="col-sm-6">
-                                    <h5>Data Engineer</h5>
-                                    <hr class="text-primary my-2">
-                                    <p class="text-primary mb-1">2019 - 2020</p>
-                                    <h6 class="mb-0">Eximio software INC</h6>
-                                </div>
-                                <div class="col-sm-6">
-                                    <h5>programmer Analyst</h5>
-                                    <hr class="text-primary my-2">
-                                    <p class="text-primary mb-1">2020 - 2021</p>
-                                    <h6 class="mb-0">Htc Global Services</h6>
-                                </div>
-                                <div class="col-sm-6">
-                                    <h5>Data Engineer</h5>
-                                    <hr class="text-primary my-2">
-                                    <p class="text-primary mb-1">2021 - 2022</p>
-                                    <h6 class="mb-0">Htc global services</h6>
-                                </div>
-                                <div class="col-sm-6">
-                                    <h5>BigData Analyst</h5>
-                                    <hr class="text-primary my-2">
-                                    <p class="text-primary mb-1">2022 - present</p>
-                                    <h6 class="mb-0">Htc Global Services</h6>
-                                </div>
-                            </div>
-                        </div>
-                        <div id="tab-2" class="tab-pane fade show p-0">
-                            <div class="row gy-5 gx-4">
-                                <div class="col-sm-6">
-                                    <h5>B.E Computer Science Engineering</h5>
-                                    <hr class="text-primary my-2">
-                                    <p class="text-primary mb-1">2015 - 2019</p>
-                                    <h6 class="mb-0">Loyola institute of technology</h6>
-                                </div>
-                                <div class="col-sm-6">
-                                    <h5>IBM certified Data analystics professional</h5>
-                                    <hr class="text-primary my-2">
-                                    <p class="text-primary mb-1">2021 - 2022</p>
-                                    <h6 class="mb-0">IBM</h6>
-                                </div>
-                                <div class="col-sm-6">
-                                    <h5>Denodo Architect Associate</h5>
-                                    <hr class="text-primary my-2">
-                                    <p class="text-primary mb-1">2021 - 2022</p>
-                                    <h6 class="mb-0">Denodo Training</h6>
-                                </div>
-                                <div class="col-sm-6">
-                                    <h5>IBM certified Data Engineering Professional</h5>
-                                    <hr class="text-primary my-2">
-                                    <p class="text-primary mb-1">2022 - present</p>
-                                    <h6 class="mb-0">IBM</h6>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Expertise End -->
+  <section class="contact" id="contact" aria-labelledby="contact-h">
+    <h2 id="contact-h">Have data that needs to get somewhere?</h2>
+    <a class="mail" href="mailto:suryakalpiya@gmail.com">suryakalpiya@gmail.com</a>
+    <p class="actions">
+      <a class="btn" href="https://www.linkedin.com/in/suryaprakash-s-289988184/">LinkedIn</a>
+      <a class="btn" href="https://github.com/suryaares">GitHub</a>
+      <a class="btn" href="assets/Suryaprakash_Samydurai_Resume.pdf" download>Resume (PDF)</a>
+    </p>
+    <footer><span>Suryaprakash Samydurai, Chennai, India</span><span>English and Tamil</span><a href="#top">Back to top</a></footer>
+  </section>
+</main>
 
-
-    <!-- Service Start -->
-    <div class="container-fluid bg-light my-5 py-6" id="service">
-        <div class="container">
-            <div class="row g-5 mb-5 wow fadeInUp" data-wow-delay="0.1s">
-                <div class="col-lg-6">
-                    <h1 class="display-5 mb-0">My Services</h1>
-                </div>
-                <div class="col-lg-6 text-lg-end">
-                    <a class="btn btn-primary py-3 px-5" href="">Hire Me</a>
-                </div>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
-                    <div class="service-item d-flex flex-column flex-sm-row bg-white rounded h-100 p-4 p-lg-5">
-                        <div class="bg-icon flex-shrink-0 mb-3">
-                            <i class="fa fa-crop-alt fa-2x text-dark"></i>
-                        </div>
-                        <div class="ms-sm-4">
-                            <h4 class="mb-3">Data flow, ETL & Datapipelines</h4>
-                            <h6 class="mb-3">Start from <span class="text-primary">$199</span></h6>
-                            <span>Data Engineer with a demonstrated history of working in Dataflow, ETL and Datapipelines. Tools like Airflow, Terraform, CI/CD, Jenkins and Ansible etc... </span>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.3s">
-                    <div class="service-item d-flex flex-column flex-sm-row bg-white rounded h-100 p-4 p-lg-5">
-                        <div class="bg-icon flex-shrink-0 mb-3">
-                            <i class="fa fa-code-branch fa-2x text-dark"></i>
-                        </div>
-                        <div class="ms-sm-4">
-                            <h4 class="mb-3">Data Analytics, Machine Learning & AI</h4>
-                            <h6 class="mb-3">Start from <span class="text-primary">$199</span></h6>
-                            <span>Data analyst with a demonstrated history of working in Data Analytics, Machine Learning, AI services industry.</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
-                    <div class="service-item d-flex flex-column flex-sm-row bg-white rounded h-100 p-4 p-lg-5">
-                        <div class="bg-icon flex-shrink-0 mb-3">
-                            <i class="fa fa-code fa-2x text-dark"></i>
-                        </div>
-                        <div class="ms-sm-4">
-                            <h4 class="mb-3">Web Design</h4>
-                            <h6 class="mb-3">Start from <span class="text-primary">$199</span></h6>
-                            <span>Designing & Building, interactive and unique websites for your unique business.</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.3s">
-                    <div class="service-item d-flex flex-column flex-sm-row bg-white rounded h-100 p-4 p-lg-5">
-                        <div class="bg-icon flex-shrink-0 mb-3">
-                            <i class="fa fa-laptop-code fa-2x text-dark"></i>
-                        </div>
-                        <div class="ms-sm-4">
-                            <h4 class="mb-3">UI/UX Design</h4>
-                            <h6 class="mb-3">Start from <span class="text-primary">$199</span></h6>
-                            <span>Creating responsive and elegant UI/UX designs for customer needs.</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Service End -->
-
-    <!-- Testimonial Start -->
-    <div class="container-fluid bg-light py-5 my-5" id="testimonial">
-        <div class="container-fluid py-5">
-            <h1 class="display-5 text-center mb-5 wow fadeInUp" data-wow-delay="0.1s">Testimonial</h1>
-            <div class="row justify-content-center">
-                <div class="col-lg-3 d-none d-lg-block">
-                    <div class="testimonial-left h-100">
-                        <img class="img-fluid wow fadeIn" data-wow-delay="0.1s" src="img/1657704621816.jpeg" alt="">
-                        <img class="img-fluid wow fadeIn" data-wow-delay="0.3s" src="img/1658242969360.jpeg" alt="">
-                        <img class="img-fluid wow fadeIn" data-wow-delay="0.5s" src="img/1650477734080.jpeg" alt="">
-                    </div>
-                </div>
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
-                    <div class="owl-carousel testimonial-carousel">
-                        <div class="testimonial-item text-center">
-                            <div class="position-relative mb-5">
-                                <img class="img-fluid rounded-circle border border-secondary p-2 mx-auto" src="img/1657704621816.jpeg" alt="">
-                                <div class="testimonial-icon">
-                                    <i class="fa fa-quote-left text-primary"></i>
-                                </div>
-                            </div>
-                            <p class="fs-5 fst-italic">Done a fabulous job...they mainly focus on customer satisfaction and quality.And the final product they given is fantastic.</p>
-                            <hr class="w-25 mx-auto">
-                            <h5>Yokeshwar RS</h5>
-                            <span>Wordpress Developer, Asta Solutions</span>
-                        </div>
-                        <div class="testimonial-item text-center">
-                            <div class="position-relative mb-5">
-                                <img class="img-fluid rounded-circle border border-secondary p-2 mx-auto" src="img/1658242969360.jpeg" alt="">
-                                <div class="testimonial-icon">
-                                    <i class="fa fa-quote-left text-primary"></i>
-                                </div>
-                            </div>
-                            <p class="fs-5 fst-italic">Timely submit and good working knowledge in Data flows and design. Good job guys..</p>
-                            <hr class="w-25 mx-auto">
-                            <h5>Sreeram</h5>
-                            <span>Data Engineer, Denodo</span>
-                        </div>
-                        <div class="testimonial-item text-center">
-                            <div class="position-relative mb-5">
-                                <img class="img-fluid rounded-circle border border-secondary p-2 mx-auto" src="img/1650477734080.jpeg" alt="">
-                                <div class="testimonial-icon">
-                                    <i class="fa fa-quote-left text-primary"></i>
-                                </div>
-                            </div>
-                            <p class="fs-5 fst-italic">Efficient quality word with less cost. Nice to work with you guys..Future again hope we will work together..</p>
-                            <hr class="w-25 mx-auto">
-                            <h5>VigneshRaja</h5>
-                            <span>Wipro</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-3 d-none d-lg-block">
-                    <div class="testimonial-right h-100">
-                        <img class="img-fluid wow fadeIn" data-wow-delay="0.1s" src="img/1657704621816.jpeg" alt="">
-                        <img class="img-fluid wow fadeIn" data-wow-delay="0.3s" src="img/1658242969360.jpeg" alt="">
-                        <img class="img-fluid wow fadeIn" data-wow-delay="0.5s" src="img/1650477734080.jpeg" alt="">
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Testimonial End -->
-
-
-    <!-- Contact Start -->
-    <div class="container-xxl pb-5" id="contact">
-        <div class="container py-5">
-            <div class="row g-5 mb-5 wow fadeInUp" data-wow-delay="0.1s">
-                <div class="col-lg-6">
-                    <h1 class="display-5 mb-0">Let's Work Together</h1>
-                </div>
-                <div class="col-lg-6 text-lg-end">
-                    <a class="btn btn-primary py-3 px-5" href="">Say Hello</a>
-                </div>
-            </div>
-            <div class="row g-5">
-                <div class="col-lg-5 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
-                    <p class="mb-2">My office:</p>
-                    <h3 class="fw-bold">Amarprakash Temple Waves, Chennai</h3>
-                    <hr class="w-100">
-                    <p class="mb-2">Call me:</p>
-                    <h3 class="fw-bold">+91-7530094980</h3>
-                    <hr class="w-100">
-                    <p class="mb-2">Mail me:</p>
-                    <h3 class="fw-bold">suryaponm@gmail.com</h3>
-                    <hr class="w-100">
-                    <p class="mb-2">Follow me:</p>
-                    <div class="d-flex pt-2">
-                        <a class="btn btn-square btn-primary me-2" href="https://twitter.com/suryaponm"><i class="fab fa-twitter"></i></a>
-                        <a class="btn btn-square btn-primary me-2" href="https://www.facebook.com/profile.php?id=100009100130075"><i class="fab fa-facebook-f"></i></a>
-                        <a class="btn btn-square btn-primary me-2" href="https://www.linkedin.com/in/suryaprakash-s-289988184/"><i class="fab fa-linkedin-in"></i></a>
-                    </div>
-                </div>
-                <div class="col-lg-7 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-                    <div class="contact-form bg-white shadow rounded p-5">
-                        <h2 class="text-center fw-bold">Working Contact Form</h2>
-                        <div id="alertMessage"></div>
-                        <form id="contactForm" novalidate="novalidate">
-                            <div class="row">
-                                <div class="col-sm-6 control-group">
-                                    <input type="text" class="form-control py-2" id="name" placeholder="Your Name"
-                                        required="required" data-validation-required-message="Please enter your name" />
-                                    <p class="help-block text-danger"></p>
-                                </div>
-                                <div class="col-sm-6 control-group">
-                                    <input type="email" class="form-control py-2" id="email" placeholder="Your Email"
-                                        required="required" data-validation-required-message="Please enter your email" />
-                                    <p class="help-block text-danger"></p>
-                                </div>
-                                <div class="col-12 control-group">
-                                    <input type="text" class="form-control py-2" id="subject" placeholder="Subject"
-                                        required="required" data-validation-required-message="Please enter a subject" />
-                                    <p class="help-block text-danger"></p>
-                                </div>
-                                <div class="col-12 control-group">
-                                    <textarea class="form-control" rows="4" id="message" placeholder="Message"
-                                        required="required"
-                                        data-validation-required-message="Please enter your message"></textarea>
-                                    <p class="help-block text-danger"></p>
-                                </div>
-                                <div class="col-12">
-                                    <button class="btn btn-primary w-100 py-2" type="submit" id="sendMessageButton">
-                                        <span>SEND</span>
-                                        <div class="d-none spinner-border spinner-border-sm text-light ms-3" role="status"></div>
-                                    </button>
-                                </div>
-                            </div>
-                        </form>
-                        <p class="text-center mt-3 mb-0">Developed by <a href="https://htmlcodex.com">HTML Codex</a></p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Contact End -->
-
-
-    <!-- Map Start -->
-    <div class="container-xxl pt-5 px-0 wow fadeInUp" data-wow-delay="0.1s">
-        <div class="container-xxl pt-5 px-0">
-            <div class="bg-dark">
-                <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5993.812678020537!2d80.11133875927048!3d12.977022608832094!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a525ff4c5e578a9%3A0x44234d1108e08549!2sAmarprakash%20Temple%20Waves!5e0!3m2!1sen!2sin!4v1660706463751!5m2!1sen!2sin"
-                frameborder="0" style="width: 100%; height: 450px; border:0;" allowfullscreen="" aria-hidden="false"
-                tabindex="0"></iframe>
-            </div>
-        </div>
-    </div>
-    <!-- Map End -->
-
-
-    <!-- Copyright Start -->
-    <div class="container-fluid bg-dark text-white py-4">
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
-                        &copy; <a class="border-bottom text-secondary" href="#">Suryaprakash Samydurai </a>, All Right Reserved.
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Copyright End -->
-
-
-    <!-- Back to Top -->
-    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
-
-
-    <!-- JavaScript Libraries -->
-    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="lib/wow/wow.min.js"></script>
-    <script src="lib/easing/easing.min.js"></script>
-    <script src="lib/waypoints/waypoints.min.js"></script>
-    <script src="lib/typed/typed.min.js"></script>
-    <script src="lib/counterup/counterup.min.js"></script>
-    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
-    <script src="lib/isotope/isotope.pkgd.min.js"></script>
-    <script src="lib/lightbox/js/lightbox.min.js"></script>
-    <script src="mail/jqBootstrapValidation.min.js"></script>
-    <script src="mail/contact-form.js"></script>
-
-    <!-- Template Javascript -->
-    <script src="js/main.js"></script>
+<script src="js/vendor/three.min.js"></script>
+<script src="js/scene.js"></script>
 </body>
-
 </html>
